@@ -4,7 +4,7 @@
  "as_of": [
   {
    "label": "DFW unemployment rate",
-   "as_of": "Sep 2026",
+   "as_of": "Oct 2026",
    "preliminary": true,
    "series_id": "LAUMT481910000000003",
    "url": "https://data.bls.gov/timeseries/LAUMT481910000000003",
@@ -20,7 +20,7 @@
   },
   {
    "label": "U.S. unemployment rate",
-   "as_of": "Oct 2026",
+   "as_of": "Nov 2026",
    "preliminary": false,
    "series_id": "LNS14000000",
    "url": "https://data.bls.gov/timeseries/LNS14000000",
@@ -44,7 +44,7 @@
   },
   {
    "label": "U.S. payroll jobs",
-   "as_of": "Oct 2026",
+   "as_of": "Nov 2026",
    "preliminary": true,
    "series_id": "CES0000000001",
    "url": "https://data.bls.gov/timeseries/CES0000000001",
@@ -60,7 +60,7 @@
   },
   {
    "label": "DFW CPI-U (bimonthly)",
-   "as_of": "Sep 2026",
+   "as_of": "Nov 2026",
    "preliminary": false,
    "series_id": "CUURS37ASA0",
    "url": "https://data.bls.gov/timeseries/CUURS37ASA0",
@@ -68,7 +68,7 @@
   },
   {
    "label": "U.S. CPI-U",
-   "as_of": "Oct 2026",
+   "as_of": "Nov 2026",
    "preliminary": false,
    "series_id": "CUUR0000SA0",
    "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
@@ -84,7 +84,7 @@
   },
   {
    "label": "Home prices, Dallas division (FHFA, quarterly)",
-   "as_of": "Q2 2026",
+   "as_of": "Q3 2026",
    "preliminary": false,
    "series_id": "ATNHPIUS19124Q",
    "url": "https://fred.stlouisfed.org/series/ATNHPIUS19124Q",
@@ -92,7 +92,7 @@
   },
   {
    "label": "Home prices, Fort Worth division (FHFA, quarterly)",
-   "as_of": "Q2 2026",
+   "as_of": "Q3 2026",
    "preliminary": false,
    "series_id": "ATNHPIUS23104Q",
    "url": "https://fred.stlouisfed.org/series/ATNHPIUS23104Q",
@@ -100,7 +100,7 @@
   },
   {
    "label": "30-year mortgage rate (weekly)",
-   "as_of": "Nov 19, 2026",
+   "as_of": "Dec 10, 2026",
    "preliminary": false,
    "series_id": "MORTGAGE30US",
    "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
@@ -108,7 +108,7 @@
   },
   {
    "label": "DFW building permits",
-   "as_of": "Sep 2026",
+   "as_of": "Oct 2026",
    "preliminary": false,
    "series_id": "DALL148BPPRIV",
    "url": "https://fred.stlouisfed.org/series/DALL148BPPRIV",
@@ -120,14 +120,14 @@
    "id": "ur_dfw",
    "label": "DFW unemployment rate",
    "value_fmt": "4.1%",
-   "period": "Sep 2026",
+   "period": "Oct 2026",
    "preliminary": true,
-   "delta_prior": "−0.3 pts vs Aug 2026",
-   "delta_year": "−0.1 pts vs Sep 2025",
+   "delta_prior": "0.0 pts vs Sep 2026",
+   "delta_year": "n/a vs Oct 2025",
    "adjustment": "Not seasonally adjusted (as published)",
-   "context": "Seasonally adjusted estimate: 4.1%. Texas 4.4%, U.S. 4.2% (seasonally adjusted, Sep 2026).",
+   "context": "Seasonally adjusted estimate: 4.2%. Texas 4.4%, U.S. 4.1% (seasonally adjusted, Oct 2026).",
    "value": 4.1,
-   "date": "2026-09-01"
+   "date": "2026-10-01"
   },
   {
    "id": "jobs_dfw",
@@ -138,7 +138,7 @@
    "delta_prior": "+18.9K vs Sep 2026",
    "delta_year": "+68.4K (+1.6%) vs Oct 2025",
    "adjustment": "Seasonally adjusted",
-   "context": "U.S. payroll jobs: +0.6% over the same 12 months.",
+   "context": "U.S. payroll jobs: +0.5% over the same 12 months.",
    "value": 4376.4,
    "date": "2026-10-01"
   },
@@ -158,47 +158,47 @@
   {
    "id": "cpi_dfw",
    "label": "DFW inflation (CPI-U, 12-month)",
-   "value_fmt": "3.0%",
-   "period": "Sep 2026",
+   "value_fmt": "2.8%",
+   "period": "Nov 2026",
    "preliminary": false,
-   "delta_prior": "+0.1 pts vs Jul 2026",
-   "delta_year": "+1.1 pts vs Sep 2025",
+   "delta_prior": "−0.1 pts vs Sep 2026",
+   "delta_year": "+1.7 pts vs Nov 2025",
    "adjustment": "Not seasonally adjusted; published every other month",
-   "context": "U.S. CPI-U: 3.7% over the year to Sep 2026.",
-   "value": 2.96,
-   "date": "2026-09-01"
+   "context": "U.S. CPI-U: 3.7% over the year to Nov 2026.",
+   "value": 2.84,
+   "date": "2026-11-01"
   },
   {
    "id": "hpi_dallas",
    "label": "Dallas home prices (vs a year earlier)",
-   "value_fmt": "+0.5%",
-   "period": "Q2 2026",
+   "value_fmt": "0.0%",
+   "period": "Q3 2026",
    "preliminary": false,
-   "delta_prior": "−0.9 pts vs Q1 2026",
-   "delta_year": "−0.1 pts vs Q2 2025",
+   "delta_prior": "−0.5 pts vs Q2 2026",
+   "delta_year": "−0.4 pts vs Q3 2025",
    "adjustment": "FHFA all-transactions index, Dallas-Plano-Irving division; quarterly, not seasonally adjusted",
-   "context": "Fort Worth-Arlington-Grapevine division: +0.7% over the same year. Dallas index level 426.4 (1995 Q1 = 100).",
-   "value": 0.53,
-   "date": "2026-04-01"
+   "context": "Fort Worth-Arlington-Grapevine division: +1.6% over the same year. Dallas index level 424.2 (1995 Q1 = 100).",
+   "value": 0.02,
+   "date": "2026-07-01"
   },
   {
    "id": "mortgage30",
    "label": "30-year mortgage rate (U.S.)",
-   "value_fmt": "7.33%",
-   "period": "Oct 2026 average",
+   "value_fmt": "7.20%",
+   "period": "Nov 2026 average",
    "preliminary": false,
-   "delta_prior": "+0.47 pts vs Sep 2026",
-   "delta_year": "+1.07 pts vs Oct 2025",
+   "delta_prior": "−0.13 pts vs Oct 2026",
+   "delta_year": "+0.96 pts vs Nov 2025",
    "adjustment": "Monthly average of Freddie Mac's weekly survey",
-   "context": "Latest weekly reading: 7.28% (Nov 19, 2026).",
-   "value": 7.328,
-   "date": "2026-10-01"
+   "context": "Latest weekly reading: 7.23% (Dec 10, 2026).",
+   "value": 7.195,
+   "date": "2026-11-01"
   }
  ],
  "signals": [
   {
    "label": "Job growth gap, DFW minus U.S.",
-   "value_fmt": "+1.0 pts",
+   "value_fmt": "+1.1 pts",
    "period": "Oct 2026",
    "note": "3-month average +0.8 pts"
   },
@@ -216,9 +216,9 @@
   },
   {
    "label": "Sahm-style gauge, DFW (heuristic)",
-   "value_fmt": "0.32 pts",
-   "period": "Sep 2026",
-   "note": "threshold 0.5; U.S. 0.00"
+   "value_fmt": "0.27 pts",
+   "period": "Oct 2026",
+   "note": "threshold 0.5; U.S. −0.03"
   },
   {
    "label": "Supersectors adding jobs (12 months)",
@@ -230,7 +230,7 @@
  "charts": {
   "unemployment": {
    "title": "Unemployment rate: DFW vs Texas vs U.S.",
-   "headline": "DFW's unemployment rate was 4.1% in Sep 2026 (preliminary; not seasonally adjusted), down 0.1 points from a year earlier. Texas: 4.4% (Oct 2026); U.S.: 4.1% (Oct 2026), both seasonally adjusted.",
+   "headline": "DFW's unemployment rate was 4.1% in Oct 2026 (preliminary; not seasonally adjusted), down n/a points from a year earlier. Texas: 4.4% (Oct 2026); U.S.: 4.0% (Nov 2026), both seasonally adjusted.",
    "y_title": "Percent of labor force",
    "traces": [
     {
@@ -372,7 +372,8 @@
       "2026-06-01",
       "2026-07-01",
       "2026-08-01",
-      "2026-09-01"
+      "2026-09-01",
+      "2026-10-01"
      ],
      "y": [
       3.9,
@@ -503,6 +504,7 @@
       4.7,
       4.6,
       4.4,
+      4.1,
       4.1
      ]
     },
@@ -645,7 +647,8 @@
       "2026-06-01",
       "2026-07-01",
       "2026-08-01",
-      "2026-09-01"
+      "2026-09-01",
+      "2026-10-01"
      ],
      "y": [
       3.7,
@@ -776,7 +779,8 @@
       4.42,
       4.35,
       4.21,
-      4.13
+      4.13,
+      4.2
      ]
     },
     {
@@ -1194,7 +1198,8 @@
       "2026-07-01",
       "2026-08-01",
       "2026-09-01",
-      "2026-10-01"
+      "2026-10-01",
+      "2026-11-01"
      ],
      "y": [
       4.8,
@@ -1326,7 +1331,8 @@
       4.1,
       4.1,
       4.2,
-      4.1
+      4.1,
+      4.0
      ]
     }
    ],
@@ -1339,7 +1345,7 @@
   },
   "jobs": {
    "title": "Payroll job growth, 12-month % change",
-   "headline": "Over the year to Oct 2026 (preliminary), DFW payroll jobs grew 1.6%, above the U.S. (0.6%) and above Texas (1.4%). Gap vs the U.S.: +1.0 points.",
+   "headline": "Over the year to Oct 2026 (preliminary), DFW payroll jobs grew 1.6%, above the U.S. (0.5%) and above Texas (1.4%). Gap vs the U.S.: +1.1 points.",
    "y_title": "Percent / percentage points",
    "traces": [
     {
@@ -1589,8 +1595,8 @@
       1.07,
       0.8,
       0.69,
-      0.53,
-      1.03
+      0.57,
+      1.08
      ]
     },
     {
@@ -2223,7 +2229,8 @@
       "2026-07-01",
       "2026-08-01",
       "2026-09-01",
-      "2026-10-01"
+      "2026-10-01",
+      "2026-11-01"
      ],
      "y": [
       1.69,
@@ -2342,8 +2349,9 @@
       0.26,
       0.21,
       0.38,
-      0.37,
-      0.56
+      0.33,
+      0.51,
+      0.48
      ]
     }
    ],
@@ -2902,7 +2910,7 @@
   },
   "wages": {
    "title": "Wages vs inflation, 12-month % change",
-   "headline": "DFW average hourly earnings were +3.6% over the year to Oct 2026 (preliminary). In Sep 2026, wages were +3.7% against DFW inflation of 3.0% (U.S.: 3.7%).",
+   "headline": "DFW average hourly earnings were +3.6% over the year to Oct 2026 (preliminary). In Nov 2026, wages were n/a against DFW inflation of 2.8% (U.S.: 3.7%).",
    "y_title": "Percent",
    "traces": [
     {
@@ -3472,7 +3480,8 @@
       "2026-03-01",
       "2026-05-01",
       "2026-07-01",
-      "2026-09-01"
+      "2026-09-01",
+      "2026-11-01"
      ],
      "y": [
       2.73,
@@ -3533,7 +3542,8 @@
       2.98,
       2.61,
       2.87,
-      2.96
+      2.96,
+      2.84
      ]
     },
     {
@@ -3663,7 +3673,9 @@
       "2026-06-01",
       "2026-07-01",
       "2026-08-01",
-      "2026-09-01"
+      "2026-09-01",
+      "2026-10-01",
+      "2026-11-01"
      ],
      "y": [
       2.5,
@@ -3782,7 +3794,9 @@
       3.53,
       3.36,
       3.4,
-      3.74
+      3.74,
+      null,
+      3.68
      ]
     }
    ],
@@ -4194,7 +4208,7 @@
   },
   "hpi": {
    "title": "Home prices, % change from a year earlier (FHFA, quarterly)",
-   "headline": "In Q2 2026, home prices were +0.5% vs a year earlier in the Dallas-Plano-Irving division and +0.7% in Fort Worth-Arlington-Grapevine (FHFA all-transactions index). The largest gain since 2017 was +27.7% for Dallas in Q2 2022.",
+   "headline": "In Q3 2026, home prices were 0.0% vs a year earlier in the Dallas-Plano-Irving division and +1.6% in Fort Worth-Arlington-Grapevine (FHFA all-transactions index). The largest gain since 2017 was +27.7% for Dallas in Q2 2022.",
    "y_title": "Percent",
    "x_hoverformat": "Q%q %Y",
    "traces": [
@@ -4246,47 +4260,49 @@
       "2025-07-01",
       "2025-10-01",
       "2026-01-01",
-      "2026-04-01"
+      "2026-04-01",
+      "2026-07-01"
      ],
      "y": [
-      10.17,
-      10.37,
+      10.18,
+      10.36,
       9.95,
       9.15,
-      8.56,
+      8.57,
       6.54,
-      5.94,
+      5.95,
       5.03,
-      4.29,
+      4.28,
       4.03,
-      3.8,
-      4.26,
-      4.07,
+      3.81,
+      4.27,
+      4.08,
       2.78,
       3.44,
-      4.94,
-      6.67,
+      4.93,
+      6.66,
       13.05,
-      18.7,
-      21.4,
-      25.32,
-      27.72,
-      22.42,
-      14.69,
-      8.8,
-      1.87,
-      0.6,
-      1.94,
-      3.1,
-      2.88,
-      2.12,
-      3.87,
-      1.41,
-      0.65,
-      0.59,
-      -0.18,
-      1.48,
-      0.53
+      18.68,
+      21.41,
+      25.34,
+      27.67,
+      22.45,
+      14.65,
+      8.74,
+      1.85,
+      0.52,
+      1.89,
+      3.12,
+      2.84,
+      2.1,
+      3.9,
+      1.44,
+      0.62,
+      0.44,
+      -0.24,
+      1.36,
+      0.49,
+      0.02
      ]
     },
     {
@@ -4337,47 +4353,49 @@
       "2025-07-01",
       "2025-10-01",
       "2026-01-01",
-      "2026-04-01"
+      "2026-04-01",
+      "2026-07-01"
      ],
      "y": [
       9.86,
       10.68,
-      9.98,
-      10.03,
-      9.6,
+      9.97,
+      10.04,
+      9.59,
       8.54,
       8.03,
-      6.84,
+      6.82,
       5.66,
       5.25,
       4.48,
       5.39,
-      5.15,
+      5.14,
       3.58,
       4.02,
       5.39,
-      7.45,
-      12.94,
+      7.46,
+      12.92,
       19.48,
       21.44,
       24.53,
-      27.4,
-      21.53,
-      13.93,
-      8.87,
-      1.29,
-      -0.1,
-      0.79,
-      1.96,
-      2.05,
-      1.46,
-      4.02,
-      1.83,
-      1.42,
+      27.41,
+      21.5,
+      13.94,
+      8.79,
+      1.2,
+      -0.15,
+      0.7,
+      1.98,
+      1.97,
+      1.52,
+      3.99,
+      1.79,
+      1.48,
+      0.78,
+      0.04,
       0.96,
-      0.06,
-      0.91,
-      0.67
+      0.85,
+      1.61
      ]
     }
    ],
@@ -4386,7 +4404,7 @@
   },
   "mortgage": {
    "title": "30-year fixed mortgage rate (U.S.)",
-   "headline": "The 30-year fixed rate averaged 7.33% in Oct 2026, 1.07 points above a year earlier; latest weekly reading 7.28% (Nov 19, 2026).",
+   "headline": "The 30-year fixed rate averaged 7.20% in Nov 2026, 0.96 points above a year earlier; latest weekly reading 7.23% (Dec 10, 2026).",
    "y_title": "Percent (monthly average)",
    "traces": [
     {
@@ -4529,7 +4547,8 @@
       "2026-07-01",
       "2026-08-01",
       "2026-09-01",
-      "2026-10-01"
+      "2026-10-01",
+      "2026-11-01"
      ],
      "y": [
       3.87,
@@ -4661,14 +4680,15 @@
       6.54,
       6.67,
       6.86,
-      7.33
+      7.33,
+      7.2
      ]
     }
    ]
   },
   "permits": {
    "title": "DFW housing units authorized, past 12 months",
-   "headline": "60,632 new homes were authorized in DFW in the 12 months to Sep 2026, 12.0% fewer than in the 12 months before.",
+   "headline": "60,295 new homes were authorized in DFW in the 12 months to Oct 2026, 11.2% fewer than in the 12 months before.",
    "y_title": "Housing units (12-month total)",
    "traces": [
     {
@@ -4799,7 +4819,8 @@
       "2026-06-01",
       "2026-07-01",
       "2026-08-01",
-      "2026-09-01"
+      "2026-09-01",
+      "2026-10-01"
      ],
      "y": [
       52954.0,
@@ -4919,7 +4940,8 @@
       61973.0,
       61275.0,
       60896.0,
-      60632.0
+      60632.0,
+      60295.0
      ]
     }
    ],
@@ -4927,7 +4949,7 @@
   },
   "sahm": {
    "title": "Sahm-rule-style gauge (heuristic)",
-   "headline": "DFW's gauge is 0.32 points (Sep 2026), below the 0.5 threshold used for the national Sahm rule; the U.S. reading is 0.00 points (Oct 2026). A heuristic, not a recession call.",
+   "headline": "DFW's gauge is 0.27 points (Oct 2026), below the 0.5 threshold used for the national Sahm rule; the U.S. reading is −0.03 points (Nov 2026). A heuristic, not a recession call.",
    "y_title": "Percentage points",
    "traces": [
     {
@@ -5058,7 +5080,8 @@
       "2026-06-01",
       "2026-07-01",
       "2026-08-01",
-      "2026-09-01"
+      "2026-09-01",
+      "2026-10-01"
      ],
      "y": [
       0.24,
@@ -5178,7 +5201,8 @@
       0.43,
       0.47,
       0.42,
-      0.32
+      0.32,
+      0.27
      ]
     },
     {
@@ -5310,7 +5334,8 @@
       "2026-07-01",
       "2026-08-01",
       "2026-09-01",
-      "2026-10-01"
+      "2026-10-01",
+      "2026-11-01"
      ],
      "y": [
       -0.07,
@@ -5431,7 +5456,8 @@
       -0.03,
       -0.07,
       0.0,
-      0.0
+      0.0,
+      -0.03
      ]
     }
    ],
@@ -5502,9 +5528,9 @@
  },
  "notes": {
   "gaps": [
-   "Oct 2025: no value was published for unemployment rate (DFW, Texas, U.S.); CPI-U (U.S.). BLS footnote: “Data unavailable due to the 2025 lapse in appropriations.” Charts leave a gap, and 12-month changes and 3-month averages that need Oct 2025 are left blank, including the 12-month change for Oct 2026 (U.S. CPI-U)."
+   "Oct 2025: no value was published for unemployment rate (DFW, Texas, U.S.); CPI-U (U.S.). BLS footnote: “Data unavailable due to the 2025 lapse in appropriations.” Charts leave a gap, and 12-month changes and 3-month averages that need Oct 2025 are left blank, including the 12-month change for Oct 2026 (U.S. CPI-U, DFW unemployment rate)."
   ],
-  "seasonal_adjustment_check": "Check of the seasonal adjustment: the same method applied to the Texas and U.S. rates matches BLS's official seasonally adjusted rates with a mean absolute error of 0.10 and 0.05 percentage points (129 and 129 months).",
+  "seasonal_adjustment_check": "Check of the seasonal adjustment: the same method applied to the Texas and U.S. rates matches BLS's official seasonally adjusted rates with a mean absolute error of 0.10 and 0.05 percentage points (129 and 130 months).",
   "seasonal_adjustment_check_values": {
    "tx": {
     "mae_pp": 0.099,
@@ -5515,8 +5541,8 @@
    "us": {
     "mae_pp": 0.052,
     "max_abs_pp": 0.157,
-    "share_within_0_1": 0.891,
-    "months": 129.0
+    "share_within_0_1": 0.892,
+    "months": 130.0
    }
   },
   "dfw_seasonal_factors_pp": {
@@ -5561,6 +5587,6 @@
    "url": "https://fred.stlouisfed.org/series/DALL148BPPRIV"
   }
  ],
- "content_hash": "170c1316d0e3e0855e2bbb7fa1d3cfce8dcb3d43e0d985b68121809018ae67ea",
- "built_utc": "2026-11-23 22:21 UTC"
+ "content_hash": "16f2c4df1303a2c89eae761ba549f7a97b984c37ec97c7015c2459f474717a10",
+ "built_utc": "2026-12-13 05:51 UTC"
 }
